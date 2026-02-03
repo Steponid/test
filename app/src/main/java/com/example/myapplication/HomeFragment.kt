@@ -33,7 +33,7 @@ class HomeFragment : Fragment() {
         val recy = view.findViewById<RecyclerView>(R.id.recy)
 
 
-        recy.adapter = adapter 
+        recy.adapter = adapter//
         recy.layoutManager = LinearLayoutManager(requireContext())
 
         return view
